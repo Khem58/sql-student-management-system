@@ -1,0 +1,11 @@
+CREATE TABLE classes (
+    id INTEGER PRIMARY KEY,
+    class_name TEXT
+);
+
+CREATE TABLE students (
+    id INTEGER PRIMARY KEY,
+    name TEXT,
+    age INTEGER,
+    class_id INTEGER
+);

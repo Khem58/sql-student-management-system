@@ -1,0 +1,14 @@
+-- Show all students
+SELECT * FROM students;
+
+-- Students older than 18
+SELECT * FROM students WHERE age > 18;
+
+-- Sort students by age
+SELECT * FROM students ORDER BY age DESC;
+
+-- Update Sara’s age
+UPDATE students SET age = 20 WHERE name = 'Sara';
+
+-- Delete John
+DELETE FROM students WHERE name = 'John';
